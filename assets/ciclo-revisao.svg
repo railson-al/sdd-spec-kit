@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="380" viewBox="0 0 960 380" role="img" aria-label="Ciclo de implementar e revisar contra a spec">
+<title>Ciclo de implementar e revisar contra a spec</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<style>
+.t{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#0550ae} .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#57606a}
+.ln{stroke:#57606a;stroke-width:2;fill:none}
+</style>
+<rect x="0.5" y="0.5" width="959" height="379" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<text x="480.0" y="40" class="t" font-size="20" font-weight="600" text-anchor="middle">Implementar e revisar: o código responde à spec</text>
+<rect x="60" y="80" width="170" height="80" rx="10" fill="#fbefff" stroke="#c297ff" stroke-width="2"/>
+<text x="145" y="114" class="t" font-size="15" font-weight="600" text-anchor="middle">Pegar uma fase</text>
+<text x="145" y="138" class="s" font-size="13" font-weight="normal" text-anchor="middle">de tasks.md</text>
+<rect x="290" y="80" width="170" height="80" rx="10" fill="#ffebe9" stroke="#ff8182" stroke-width="2"/>
+<text x="375" y="114" class="t" font-size="15" font-weight="600" text-anchor="middle">Escrever os testes</text>
+<text x="375" y="138" class="s" font-size="13" font-weight="normal" text-anchor="middle">eles devem falhar</text>
+<rect x="520" y="80" width="170" height="80" rx="10" fill="#dafbe1" stroke="#4ac26b" stroke-width="2"/>
+<text x="605" y="114" class="t" font-size="15" font-weight="600" text-anchor="middle">Implementar</text>
+<text x="605" y="138" class="s" font-size="13" font-weight="normal" text-anchor="middle">até os testes passarem</text>
+<rect x="750" y="80" width="170" height="80" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="835" y="114" class="t" font-size="15" font-weight="600" text-anchor="middle">Revisar</text>
+<text x="835" y="138" class="s" font-size="13" font-weight="normal" text-anchor="middle">código x spec e SC</text>
+<line x1="232" y1="120" x2="288" y2="120" class="ln" marker-end="url(#a)"/>
+<line x1="462" y1="120" x2="518" y2="120" class="ln" marker-end="url(#a)"/>
+<line x1="692" y1="120" x2="748" y2="120" class="ln" marker-end="url(#a)"/>
+<path d="M835,160 C835,230 145,230 145,166" class="ln" marker-end="url(#a)"/>
+<text x="490" y="248" class="s" font-size="13" font-weight="normal" text-anchor="middle">tudo de acordo: próxima fase</text>
+<rect x="600" y="270" width="320" height="70" rx="10" fill="#fff8c5" stroke="#d4a72c" stroke-width="2"/>
+<text x="760" y="298" class="t" font-size="15" font-weight="600" text-anchor="middle">Comportamento precisa mudar?</text>
+<text x="760" y="322" class="s" font-size="13" font-weight="normal" text-anchor="middle">atualize spec.md primeiro, depois o código</text>
+<line x1="870" y1="160" x2="870" y2="266" class="ln" marker-end="url(#a)"/>
+<text x="880" y="215" class="s" font-size="13" font-weight="normal" text-anchor="start">não bate</text>
+<rect x="40" y="270" width="320" height="70" rx="10" fill="#ddf4ff" stroke="#54aeff" stroke-width="2"/>
+<text x="200" y="298" class="t" font-size="15" font-weight="600" text-anchor="middle">Checkpoint de cada história</text>
+<text x="200" y="322" class="s" font-size="13" font-weight="normal" text-anchor="middle">US1 sozinha já é um produto usável (MVP)</text>
+</svg>

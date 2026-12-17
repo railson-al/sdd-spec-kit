@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" role="img" aria-label="Fluxo do Spec-Driven Development com o Spec Kit">
+<title>Fluxo do Spec-Driven Development com o Spec Kit</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<style>
+.t{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328} .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#0550ae} .s{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif;fill:#57606a}
+.ln{stroke:#57606a;stroke-width:2;fill:none}
+</style>
+<rect x="0.5" y="0.5" width="959" height="329" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<text x="480.0" y="40" class="t" font-size="20" font-weight="600" text-anchor="middle">Spec-Driven Development: do problema ao código revisado</text>
+<rect x="20" y="62" width="920" height="52" rx="10" fill="#ddf4ff" stroke="#54aeff" stroke-width="1.5"/>
+<text x="480" y="86" class="t" font-size="14" font-weight="600" text-anchor="middle">Constitution: regras do projeto, escritas uma vez e válidas para toda feature</text>
+<text x="480" y="105" class="m" font-size="12" font-weight="normal" text-anchor="middle">.specify/memory/constitution.md</text>
+<line x1="100" y1="114" x2="100" y2="142" class="ln" marker-end="url(#a)"/>
+<rect x="20" y="144" width="160" height="128" rx="10" fill="#fff8c5" stroke="#d4a72c" stroke-width="2"/>
+<text x="100" y="174" class="t" font-size="16" font-weight="600" text-anchor="middle">1. Especificar</text>
+<text x="100" y="196" class="s" font-size="13" font-weight="normal" text-anchor="middle">o quê e por quê</text>
+<text x="100" y="226" class="m" font-size="13" font-weight="600" text-anchor="middle">spec.md</text>
+<text x="100" y="252" class="s" font-size="12" font-weight="normal" text-anchor="middle">US, FR, SC</text>
+<line x1="182" y1="208" x2="208" y2="208" class="ln" marker-end="url(#a)"/>
+<line x1="290" y1="114" x2="290" y2="142" class="ln" marker-end="url(#a)"/>
+<rect x="210" y="144" width="160" height="128" rx="10" fill="#dafbe1" stroke="#4ac26b" stroke-width="2"/>
+<text x="290" y="174" class="t" font-size="16" font-weight="600" text-anchor="middle">2. Planejar</text>
+<text x="290" y="196" class="s" font-size="13" font-weight="normal" text-anchor="middle">stack, dados, rotas</text>
+<text x="290" y="226" class="m" font-size="13" font-weight="600" text-anchor="middle">plan.md</text>
+<text x="290" y="252" class="s" font-size="12" font-weight="normal" text-anchor="middle">Constitution Check</text>
+<line x1="372" y1="208" x2="398" y2="208" class="ln" marker-end="url(#a)"/>
+<line x1="480" y1="114" x2="480" y2="142" class="ln" marker-end="url(#a)"/>
+<rect x="400" y="144" width="160" height="128" rx="10" fill="#fbefff" stroke="#c297ff" stroke-width="2"/>
+<text x="480" y="174" class="t" font-size="16" font-weight="600" text-anchor="middle">3. Tarefas</text>
+<text x="480" y="196" class="s" font-size="13" font-weight="normal" text-anchor="middle">passos pequenos</text>
+<text x="480" y="226" class="m" font-size="13" font-weight="600" text-anchor="middle">tasks.md</text>
+<text x="480" y="252" class="s" font-size="12" font-weight="normal" text-anchor="middle">T001... [US1]</text>
+<line x1="562" y1="208" x2="588" y2="208" class="ln" marker-end="url(#a)"/>
+<line x1="670" y1="114" x2="670" y2="142" class="ln" marker-end="url(#a)"/>
+<rect x="590" y="144" width="160" height="128" rx="10" fill="#ffebe9" stroke="#ff8182" stroke-width="2"/>
+<text x="670" y="174" class="t" font-size="16" font-weight="600" text-anchor="middle">4. Implementar</text>
+<text x="670" y="196" class="s" font-size="13" font-weight="normal" text-anchor="middle">uma fase por vez</text>
+<text x="670" y="226" class="m" font-size="13" font-weight="600" text-anchor="middle">código + testes</text>
+<text x="670" y="252" class="s" font-size="12" font-weight="normal" text-anchor="middle">checkpoint por história</text>
+<line x1="752" y1="208" x2="778" y2="208" class="ln" marker-end="url(#a)"/>
+<line x1="860" y1="114" x2="860" y2="142" class="ln" marker-end="url(#a)"/>
+<rect x="780" y="144" width="160" height="128" rx="10" fill="#f6f8fa" stroke="#8c959f" stroke-width="2"/>
+<text x="860" y="174" class="t" font-size="16" font-weight="600" text-anchor="middle">5. Revisar</text>
+<text x="860" y="196" class="s" font-size="13" font-weight="normal" text-anchor="middle">contra a spec</text>
+<text x="860" y="226" class="m" font-size="13" font-weight="600" text-anchor="middle">checklists/</text>
+<text x="860" y="252" class="s" font-size="12" font-weight="normal" text-anchor="middle">requirements.md</text>
+<text x="100" y="300" class="s" font-size="13" font-weight="normal" text-anchor="start">Antes de planejar, resolva todo [NEEDS CLARIFICATION] da spec</text>
+<text x="940" y="300" class="s" font-size="13" font-weight="normal" text-anchor="end">Revise cada etapa antes de seguir para a próxima</text>
+</svg>
